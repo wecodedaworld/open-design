@@ -228,21 +228,21 @@
    OS-level prefers-color-scheme media query (system mode = no data-theme attr). */
 [data-theme="dark"] {
   color-scheme: dark;
-  --bg: #171c25;
-  --bg-app: #141922;
-  --bg-panel: #202733;
-  --bg-subtle: #2c3543;
-  --bg-muted: #394557;
+  --bg: #000000;
+  --bg-app: #000000;
+  --bg-panel: #111111;
+  --bg-subtle: #1c1c1c;
+  --bg-muted: #292929;
   --bg-fill-tertiary: rgba(255, 255, 255, 0.06);
   --bg-fill-secondary: rgba(255, 255, 255, 0.10);
   --bg-fill: rgba(255, 255, 255, 0.16);
-  --bg-elevated: #252e3b;
-  --glass-regular: rgba(37, 46, 59, 0.94);
+  --bg-elevated: #171717;
+  --glass-regular: rgba(23, 23, 23, 0.96);
   --glass-edge-highlight: color-mix(in srgb, #fff 14%, transparent);
-  --border: #394658;
+  --border: #303030;
   --border-strong: #848484;
   --border-selected: #a3a3a3;
-  --border-soft: #2c3543;
+  --border-soft: #1c1c1c;
 
   --text: #ededed;
   --text-strong: #fafafa;
@@ -283,29 +283,29 @@
   --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.25);
   --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6), 0 8px 16px rgba(0, 0, 0, 0.3);
 
-  --code-header-bg: #1e1e20;
-  --code-body-bg: #18181b;
+  --code-header-bg: #171717;
+  --code-body-bg: #0a0a0a;
 }
 
 /* System mode: follow OS preference when no explicit data-theme is set. */
 @media (prefers-color-scheme: dark) {
   html:not([data-theme]) {
     color-scheme: dark;
-    --bg: #171c25;
-    --bg-app: #141922;
-    --bg-panel: #202733;
-    --bg-subtle: #2c3543;
-    --bg-muted: #394557;
+    --bg: #000000;
+    --bg-app: #000000;
+    --bg-panel: #111111;
+    --bg-subtle: #1c1c1c;
+    --bg-muted: #292929;
     --bg-fill-tertiary: rgba(255, 255, 255, 0.06);
     --bg-fill-secondary: rgba(255, 255, 255, 0.10);
     --bg-fill: rgba(255, 255, 255, 0.16);
-    --bg-elevated: #252e3b;
-    --glass-regular: rgba(37, 46, 59, 0.94);
+    --bg-elevated: #171717;
+    --glass-regular: rgba(23, 23, 23, 0.96);
     --glass-edge-highlight: color-mix(in srgb, #fff 14%, transparent);
-    --border: #394658;
+    --border: #303030;
     --border-strong: #848484;
     --border-selected: #a3a3a3;
-    --border-soft: #2c3543;
+    --border-soft: #1c1c1c;
 
     --text: #ededed;
     --text-strong: #fafafa;
@@ -346,17 +346,17 @@
     --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.25);
     --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6), 0 8px 16px rgba(0, 0, 0, 0.3);
 
-    --code-header-bg: #1e1e20;
-    --code-body-bg: #18181b;
+    --code-header-bg: #171717;
+    --code-body-bg: #0a0a0a;
   }
 }
 
-/* Blue actions and cool surfaces in the existing dark theme. */
+/* Blue actions on black surfaces in the existing dark theme. */
 [data-theme="dark"] {
   --action: #75aaff;
   --action-hover: #95bdff;
-  --action-ink: #101c30;
-  --action-soft: #243c60;
+  --action-ink: #081426;
+  --action-soft: #13243d;
   --selected: #91baff;
   --selected-soft: rgba(117, 170, 255, 0.16);
 }
@@ -364,8 +364,8 @@
   html:not([data-theme]) {
     --action: #75aaff;
     --action-hover: #95bdff;
-    --action-ink: #101c30;
-    --action-soft: #243c60;
+    --action-ink: #081426;
+    --action-soft: #13243d;
     --selected: #91baff;
     --selected-soft: rgba(117, 170, 255, 0.16);
   }
