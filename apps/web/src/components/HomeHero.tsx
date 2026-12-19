@@ -1575,6 +1575,10 @@ export const HomeHero = forwardRef<HomeHeroHandle, Props>(function HomeHero(
           headlines (a narrow "?") are left alone. */}
       {isDock ? null : (
         <>
+          <div className="home-hero__brand" aria-hidden="true">
+            <span className="home-hero__brand-mark od-brand-glyph" />
+            <span className="home-hero__brand-name">OpenDesign</span>
+          </div>
           <h1
             className={
               'home-hero__title' +

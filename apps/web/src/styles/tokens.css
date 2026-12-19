@@ -6,38 +6,42 @@
      执行记录的完成勾和意图澄清的选项勾是同一张,所以放全局。 */
   --tick-img: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5IiBmaWxsPSIjMjAyMDIwIi8+PHBhdGggZD0iTTEyIDIyQzE3LjUyMjggMjIgMjIgMTcuNTIyOCAyMiAxMkMyMiA2LjQ3NzE1IDE3LjUyMjggMiAxMiAyQzYuNDc3MTUgMiAyIDYuNDc3MTUgMiAxMkMyIDE3LjUyMjggNi40NzcxNSAyMiAxMiAyMlpNMTcuNDU3MSA5LjQ1NzExTDExIDE1LjkxNDJMNi43OTI4OSAxMS43MDcxTDguMjA3MTEgMTAuMjkyOUwxMSAxMy4wODU4TDE2LjA0MjkgOC4wNDI4OUwxNy40NTcxIDkuNDU3MTFaIiBmaWxsPSIjMDBGRjA4Ii8+PC9zdmc+");
   /* 选中项的字色 —— 比正文重一档,产品指定的色号 */
-  --select-ink: #353535;
+  --select-ink: #493d33;
+  --action: #a84e35;
+  --action-hover: #903e28;
+  --action-ink: #fffaf4;
+  --action-soft: #f5e4d9;
   /* OpenDesign system palette. Neutrals carry the interface; brand green is
      reserved for sparse feedback, selected assists, and brand emphasis. */
-  --bg: #fff;
-  --bg-app: #fff;
-  --bg-panel: #fafafa;
-  --bg-subtle: #ededed;
-  --bg-muted: #dbdbdb;
+  --bg: #fffdf9;
+  --bg-app: #f7f4ee;
+  --bg-panel: #fbf8f2;
+  --bg-subtle: #eee8df;
+  --bg-muted: #e2dacf;
   --bg-fill-tertiary: rgba(0, 0, 0, 0.03);
   --bg-fill-secondary: rgba(0, 0, 0, 0.06);
   --bg-fill: rgba(0, 0, 0, 0.12);
-  --bg-elevated: #fafafa;
+  --bg-elevated: #fffdf9;
   /* Liquid Glass — frosted "regular" material for floating functional layers
      (nav rail, toolbars, popovers) per the material spec. Translucent surface
      + backdrop blur; falls back to a solid --bg-panel where unsupported. */
-  --glass-regular: rgba(250, 250, 250, 0.66);
+  --glass-regular: rgba(255, 253, 249, 0.94);
   --glass-regular-blur: 28px;
   /* Bright top-edge sheen that reads as glass thickness on a frosted pane. */
   --glass-edge-highlight: color-mix(in srgb, #fff 65%, transparent);
   /* Entry ground shares the app surface — the nav rail is a solid panel now,
      so the page behind it no longer needs a tinted ground to float on. */
   --entry-ground: var(--bg);
-  --border: #dbdbdb;
-  --border-strong: #bdbdbd;
-  --border-selected: #a3a3a3;
-  --border-soft: #ededed;
+  --border: #ded6ca;
+  --border-strong: #bcb1a3;
+  --border-selected: #a69786;
+  --border-soft: #eae3d9;
 
-  --text: #494949;
-  --text-strong: #202020;
-  --text-muted: #5c5c5c;
-  --text-soft: #848484;
-  --text-faint: #bdbdbd;
+  --text: #494139;
+  --text-strong: #29231e;
+  --text-muted: #655b51;
+  --text-soft: #796e63;
+  --text-faint: #a99d90;
 
   --accent: #353535;
   --accent-contrast: #fafafa;
@@ -74,8 +78,8 @@
      Its own pair rather than borrowing --send-*: that one is the send mark's
      glyph-on-disc and inverts the roles, and the inks differ. Theme-
      independent — the pair carries its own contrast either way. */
-  --upgrade-ground: #00ff08;
-  --upgrade-ink: #121212;
+  --upgrade-ground: var(--action);
+  --upgrade-ink: var(--action-ink);
 
   /* Composer send button: saturated green glyph on a near-black disc (the
      supplied mark, 发送按钮.svg / Group 2147224569.svg). Theme-independent —
@@ -203,8 +207,8 @@
      fidelity card, focused input ring, active filter pill — so a primary
      CTA and a selected state can coexist on the same screen without
      competing. --selected-soft is the 16% tint for outer rings / fills. */
-  --selected: #353535;
-  --selected-soft: color-mix(in srgb, #353535 12%, transparent);
+  --selected: #86432f;
+  --selected-soft: color-mix(in srgb, #a34d34 12%, transparent);
 
   --serif: "Albert Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
   --sans: "Albert Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -344,5 +348,21 @@
 
     --code-header-bg: #1e1e20;
     --code-body-bg: #18181b;
+  }
+}
+
+/* Warm action colors remain legible on the dark workspace. */
+[data-theme="dark"] {
+  --action: #e59a7c;
+  --action-hover: #f2b196;
+  --action-ink: #302018;
+  --action-soft: #493126;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) {
+    --action: #e59a7c;
+    --action-hover: #f2b196;
+    --action-ink: #302018;
+    --action-soft: #493126;
   }
 }

@@ -2781,6 +2781,14 @@
   color: var(--composer-send-fg);
   box-shadow: none;
 }
+/* Match the creation action while retaining the running indicator colors. */
+.app .composer-send:not(.stop),
+.chat-skin .composer-send:not(.stop),
+.chat-composer-fixed-layer .composer-send:not(.stop) {
+  --composer-send-bg: var(--action);
+  --composer-send-fg: var(--action-ink);
+  border-radius: 10px;
+}
 /* Hover stays `:not(.stop)`: only the SEND disc lifts toward its glyph colour.
    The executing button keeps its ground flat on hover — Group 2147224570.svg
    draws the hovered run state on the same #202020 — and swaps its glyph for
@@ -2792,7 +2800,7 @@
 .chat-composer-fixed-layer .composer-send:not(.stop):hover:not(:disabled),
 .chat-composer-fixed-layer .composer-send:not(.stop):active:not(:disabled) {
   /* Same hover as Home: the disc lifts toward its own glyph colour. */
-  background: color-mix(in srgb, var(--composer-send-bg) 88%, var(--send-ground));
+  background: var(--action-hover);
   color: var(--composer-send-fg);
   box-shadow: none;
   transform: none;

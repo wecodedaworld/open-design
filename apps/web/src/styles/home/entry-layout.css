@@ -1679,12 +1679,12 @@
      the literal so dark inverts with the rest of the theme (#fafafa there) —
      a 10% veil of near-black would be invisible on the dark ground. Label +
      icon keep the spec's --selected. */
-  background: color-mix(in srgb, var(--text-strong) 10%, transparent);
+  background: var(--action-soft);
   color: var(--selected);
   border-color: transparent;
 }
 .entry-nav-rail__btn.is-active:hover {
-  background: color-mix(in srgb, var(--text-strong) 10%, transparent);
+  background: var(--action-soft);
   border-color: transparent;
 }
 .entry-nav-rail__btn:focus-visible {
@@ -7059,7 +7059,9 @@ body[data-web-modal-scroll-lock] .entry-main--scroll {
 }
 .entry-nav-rail__account-menu {
   padding: 6px;
-  border-radius: var(--radius-lg);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
 }
 /* Sequential top-to-bottom entrance: each row fades + rises in with a small
    stagger, so the menu content "loads in" instead of appearing all at once.
@@ -7403,7 +7405,7 @@ button.entry-nav-rail__menu-credits-row:active:not(:disabled) {
   width: 100%;
   height: 34px;
   padding: 0 9px;
-  border-radius: var(--radius-sm);
+  border-radius: 8px;
   font: inherit;
   font-size: 13px;
   color: var(--text);

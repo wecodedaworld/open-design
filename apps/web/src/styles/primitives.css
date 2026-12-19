@@ -322,8 +322,8 @@ textarea { resize: vertical; font-family: inherit; }
   background: var(--glass-regular);
   -webkit-backdrop-filter: var(--glass-backdrop);
   backdrop-filter: var(--glass-backdrop);
-  border: 1px solid var(--material-separator);
-  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  border-radius: 12px;
   box-shadow: var(--shadow-lg);
 }
 .od-select-menu.portal {
@@ -339,7 +339,7 @@ textarea { resize: vertical; font-family: inherit; }
 .od-select-option {
   width: 100%;
   min-width: 0;
-  min-height: 30px;
+  min-height: 34px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 16px;
   align-items: center;
@@ -348,7 +348,7 @@ textarea { resize: vertical; font-family: inherit; }
   color: var(--text);
   background: transparent;
   border: 0;
-  border-radius: var(--radius-sm);
+  border-radius: 8px;
   font: inherit;
   font-size: 13px;
   text-align: left;

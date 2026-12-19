@@ -19,7 +19,7 @@
   color: var(--text);
   background: transparent;
   border: var(--stroke-thin, 1px) solid var(--border);
-  border-radius: var(--radius-sm);
+  border-radius: 10px;
   cursor: pointer;
   transition:
     background-color var(--duration-ultra-fast, 50ms) var(--curve-easy-ease, ease),
@@ -59,20 +59,20 @@
 }
 
 .primary {
-  background: var(--text-strong);
-  border-color: var(--text-strong);
-  border-radius: var(--radius-pill);
-  color: var(--bg);
+  background: var(--action);
+  border-color: var(--action);
+  border-radius: 10px;
+  color: var(--action-ink);
 }
 
 .primary:hover:not(:disabled) {
-  background: #353535;
-  border-color: #353535;
+  background: var(--action-hover);
+  border-color: var(--action-hover);
 }
 
 .primary:active:not(:disabled) {
-  background: var(--text);
-  border-color: var(--text);
+  background: var(--action-hover);
+  border-color: var(--action-hover);
 }
 
 .primaryGhost {

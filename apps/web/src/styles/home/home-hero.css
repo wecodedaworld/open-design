@@ -80,18 +80,17 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  margin-bottom: 12px;
   color: var(--text-muted);
   font-size: 13px;
 }
-/* The brand glyph is a self-shaped superellipse tile (rendered through
-   .od-brand-glyph), so it needs no panel disc behind it. */
+/* The brand glyph uses the same accent as the creation action. */
 .home-hero__brand-mark {
-  position: absolute;
-  top: 50%;
-  right: calc(100% + 8px);
-  transform: translateY(-50%);
-  width: 26px;
-  height: 26px;
+  position: static;
+  width: 22px;
+  height: 22px;
+  margin-right: 7px;
+  background-color: var(--action);
 }
 .home-hero__brand-name {
   font-family: var(--serif);
@@ -148,9 +147,8 @@
      The two Song faces behind it are what actually make 让我们创建原型 read
      as a serif; drop them if the headline should stay sans in Chinese. */
   font-family: Georgia, "Songti SC", STSong, SimSun, serif;
-  font-weight: 600;
-  /* 32 (per product, was 42). */
-  font-size: 32px;
+  font-weight: 400;
+  font-size: clamp(32px, 3.5vw, 46px);
   line-height: 1.24;
   letter-spacing: -0.02em;
   /* Pure black (per product), one step past `--text-strong`'s #202020. A
@@ -158,7 +156,7 @@
      strongest text reads the same token and is not meant to move with the
      headline. Dark mode keeps the token — #000 on a dark ground is
      unreadable — via the two overrides below. */
-  color: #000;
+  color: var(--text-strong);
   text-align: center;
 }
 :lang(ja) .home-hero__title {
@@ -552,11 +550,11 @@
      gray the nav rail's active item uses, so the two read as one selection
      tone across the entry screen. A translucent white is not an option: it
      picks up whatever the page wash is doing underneath. */
-  background: var(--bg-subtle);
+  background: var(--bg-panel);
   transition: background-color var(--duration-faster, 100ms) var(--curve-easy-ease, ease);
-  /* Borderless: the tinted surface alone provides the grouping; the inner
-     input card keeps the only stroke. */
-  border: none;
+  /* A fine edge separates the composer from the workspace. */
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
   /* Rounder, and concentric with the inner input card: outer radius = inner
      radius (16px) + the 4px gap (this card's side padding), so the two corners
      run parallel and read as consistent. */
@@ -579,9 +577,7 @@
   z-index: 2;
   width: 100%;
   max-width: 720px;
-  /* Inner prompt surface stays white; the outer composer card provides the
-     subtle selected-gray grouping. */
-  background: var(--bg-app);
+  background: var(--bg);
   /* Stroke only appears once the user engages the field (focus-within
      below); idle state stays borderless. */
   border: var(--stroke-thin) solid transparent;
@@ -2824,11 +2820,9 @@
   }
 }
 .home-hero__submit {
-  /* The supplied send mark (发送按钮.svg): a near-black rounded square with the
-     green arrow inside it. `--send-ink` is the disc, `--send-ground` the glyph;
-     the pair carries its own contrast, so it is the same in both themes. */
-  --home-hero-submit-bg: var(--send-ink);
-  --home-hero-submit-fg: var(--send-ground);
+  /* The creation action uses the shared accent colors. */
+  --home-hero-submit-bg: var(--action);
+  --home-hero-submit-fg: var(--action-ink);
 
   appearance: none;
   display: inline-flex;
@@ -2862,7 +2856,7 @@
 }
 .home-hero__submit:hover:not(:disabled),
 .home-hero__submit:active:not(:disabled) {
-  background: color-mix(in srgb, var(--home-hero-submit-bg) 88%, var(--send-ground));
+  background: var(--action-hover);
   color: var(--home-hero-submit-fg);
   box-shadow: none;
   transform: none;
@@ -2874,9 +2868,7 @@
 }
 
 .home-hero__submit:disabled {
-  /* Idle (nothing typed) reads identical to the active state — always the
-     black disc + green arrow, so the button never shifts color when the user
-     starts typing. */
+  /* Keep the action color stable as the prompt is entered. */
   opacity: 1;
   cursor: default;
   background: var(--home-hero-submit-bg);
