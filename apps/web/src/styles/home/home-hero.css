@@ -134,7 +134,7 @@
 .home-hero__title {
   /* The subtitle below carries the gap to the composer card now; this only
      needs the tight pairing space to its own second line. */
-  margin: 0 0 var(--spacing-4);
+  margin: 0 0 var(--spacing-20);
   /* Georgia for the headline (per product). Referenced as a SYSTEM font, not
      bundled: the file is Microsoft's Georgia (© 2006 Microsoft, Matthew
      Carter), whose licence covers the products it ships with rather than
