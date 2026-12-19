@@ -356,7 +356,7 @@ textarea { resize: vertical; font-family: inherit; }
 }
 .od-select-option:hover:not(:disabled),
 .od-select-option.active:not(:disabled) {
-  background: var(--vibrancy-fill-secondary);
+  background: var(--action-soft);
 }
 .od-select-option.selected {
   color: var(--text);

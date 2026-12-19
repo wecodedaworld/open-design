@@ -146,11 +146,11 @@
      headline would fall straight through to the UI sans and look unchanged.
      The two Song faces behind it are what actually make 让我们创建原型 read
      as a serif; drop them if the headline should stay sans in Chinese. */
-  font-family: Georgia, "Songti SC", STSong, SimSun, serif;
-  font-weight: 400;
-  font-size: clamp(32px, 3.5vw, 46px);
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: clamp(30px, 3.2vw, 44px);
   line-height: 1.24;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.045em;
   /* Pure black (per product), one step past `--text-strong`'s #202020. A
      literal rather than a change to that token: the rest of the app's
      strongest text reads the same token and is not meant to move with the
@@ -413,9 +413,10 @@
   /* Hover darkens the RING, not the inside: the pill has no fill at rest, so
      growing one on hover would make it change category rather than state.
      One step up the same ink ladder the rest ring is mixed from. */
-  border-color: color-mix(in srgb, var(--text) 40%, transparent);
-  background: transparent;
-  transform: translateY(-0.5px);
+  border-color: var(--action);
+  background: var(--action-soft);
+  color: var(--selected);
+  transform: translateY(-1px);
 }
 /* No per-type colour (OPEND-3103, product 2026-09-16, per the #7635 Demo):
    the icon inherits the pill's ink like the label, on every type including

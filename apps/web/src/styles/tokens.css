@@ -6,42 +6,42 @@
      执行记录的完成勾和意图澄清的选项勾是同一张,所以放全局。 */
   --tick-img: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5IiBmaWxsPSIjMjAyMDIwIi8+PHBhdGggZD0iTTEyIDIyQzE3LjUyMjggMjIgMjIgMTcuNTIyOCAyMiAxMkMyMiA2LjQ3NzE1IDE3LjUyMjggMiAxMiAyQzYuNDc3MTUgMiAyIDYuNDc3MTUgMiAxMkMyIDE3LjUyMjggNi40NzcxNSAyMiAxMiAyMlpNMTcuNDU3MSA5LjQ1NzExTDExIDE1LjkxNDJMNi43OTI4OSAxMS43MDcxTDguMjA3MTEgMTAuMjkyOUwxMSAxMy4wODU4TDE2LjA0MjkgOC4wNDI4OUwxNy40NTcxIDkuNDU3MTFaIiBmaWxsPSIjMDBGRjA4Ii8+PC9zdmc+");
   /* 选中项的字色 —— 比正文重一档,产品指定的色号 */
-  --select-ink: #493d33;
-  --action: #a84e35;
-  --action-hover: #903e28;
-  --action-ink: #fffaf4;
-  --action-soft: #f5e4d9;
+  --select-ink: #26364d;
+  --action: #1465d8;
+  --action-hover: #1055b8;
+  --action-ink: #ffffff;
+  --action-soft: #e5efff;
   /* OpenDesign system palette. Neutrals carry the interface; brand green is
      reserved for sparse feedback, selected assists, and brand emphasis. */
-  --bg: #fffdf9;
-  --bg-app: #f7f4ee;
-  --bg-panel: #fbf8f2;
-  --bg-subtle: #eee8df;
-  --bg-muted: #e2dacf;
+  --bg: #fff;
+  --bg-app: #fff;
+  --bg-panel: #fafafa;
+  --bg-subtle: #ededed;
+  --bg-muted: #dbdbdb;
   --bg-fill-tertiary: rgba(0, 0, 0, 0.03);
   --bg-fill-secondary: rgba(0, 0, 0, 0.06);
   --bg-fill: rgba(0, 0, 0, 0.12);
-  --bg-elevated: #fffdf9;
+  --bg-elevated: #fafafa;
   /* Liquid Glass — frosted "regular" material for floating functional layers
      (nav rail, toolbars, popovers) per the material spec. Translucent surface
      + backdrop blur; falls back to a solid --bg-panel where unsupported. */
-  --glass-regular: rgba(255, 253, 249, 0.94);
+  --glass-regular: rgba(250, 250, 250, 0.66);
   --glass-regular-blur: 28px;
   /* Bright top-edge sheen that reads as glass thickness on a frosted pane. */
   --glass-edge-highlight: color-mix(in srgb, #fff 65%, transparent);
   /* Entry ground shares the app surface — the nav rail is a solid panel now,
      so the page behind it no longer needs a tinted ground to float on. */
   --entry-ground: var(--bg);
-  --border: #ded6ca;
-  --border-strong: #bcb1a3;
-  --border-selected: #a69786;
-  --border-soft: #eae3d9;
+  --border: #dbdbdb;
+  --border-strong: #bdbdbd;
+  --border-selected: #a3a3a3;
+  --border-soft: #ededed;
 
-  --text: #494139;
-  --text-strong: #29231e;
-  --text-muted: #655b51;
-  --text-soft: #796e63;
-  --text-faint: #a99d90;
+  --text: #494949;
+  --text-strong: #202020;
+  --text-muted: #5c5c5c;
+  --text-soft: #848484;
+  --text-faint: #bdbdbd;
 
   --accent: #353535;
   --accent-contrast: #fafafa;
@@ -207,8 +207,8 @@
      fidelity card, focused input ring, active filter pill — so a primary
      CTA and a selected state can coexist on the same screen without
      competing. --selected-soft is the 16% tint for outer rings / fills. */
-  --selected: #86432f;
-  --selected-soft: color-mix(in srgb, #a34d34 12%, transparent);
+  --selected: #145ab9;
+  --selected-soft: color-mix(in srgb, #1877f2 12%, transparent);
 
   --serif: "Albert Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
   --sans: "Albert Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -228,21 +228,21 @@
    OS-level prefers-color-scheme media query (system mode = no data-theme attr). */
 [data-theme="dark"] {
   color-scheme: dark;
-  --bg: #202020;
-  --bg-app: #202020;
-  --bg-panel: #353535;
-  --bg-subtle: #494949;
-  --bg-muted: #5c5c5c;
+  --bg: #171c25;
+  --bg-app: #141922;
+  --bg-panel: #202733;
+  --bg-subtle: #2c3543;
+  --bg-muted: #394557;
   --bg-fill-tertiary: rgba(255, 255, 255, 0.06);
   --bg-fill-secondary: rgba(255, 255, 255, 0.10);
   --bg-fill: rgba(255, 255, 255, 0.16);
-  --bg-elevated: #353535;
-  --glass-regular: rgba(53, 53, 53, 0.66);
+  --bg-elevated: #252e3b;
+  --glass-regular: rgba(37, 46, 59, 0.94);
   --glass-edge-highlight: color-mix(in srgb, #fff 14%, transparent);
-  --border: #5c5c5c;
+  --border: #394658;
   --border-strong: #848484;
   --border-selected: #a3a3a3;
-  --border-soft: #494949;
+  --border-soft: #2c3543;
 
   --text: #ededed;
   --text-strong: #fafafa;
@@ -291,21 +291,21 @@
 @media (prefers-color-scheme: dark) {
   html:not([data-theme]) {
     color-scheme: dark;
-    --bg: #202020;
-    --bg-app: #202020;
-    --bg-panel: #353535;
-    --bg-subtle: #494949;
-    --bg-muted: #5c5c5c;
+    --bg: #171c25;
+    --bg-app: #141922;
+    --bg-panel: #202733;
+    --bg-subtle: #2c3543;
+    --bg-muted: #394557;
     --bg-fill-tertiary: rgba(255, 255, 255, 0.06);
     --bg-fill-secondary: rgba(255, 255, 255, 0.10);
     --bg-fill: rgba(255, 255, 255, 0.16);
-    --bg-elevated: #353535;
-    --glass-regular: rgba(53, 53, 53, 0.66);
+    --bg-elevated: #252e3b;
+    --glass-regular: rgba(37, 46, 59, 0.94);
     --glass-edge-highlight: color-mix(in srgb, #fff 14%, transparent);
-    --border: #5c5c5c;
+    --border: #394658;
     --border-strong: #848484;
     --border-selected: #a3a3a3;
-    --border-soft: #494949;
+    --border-soft: #2c3543;
 
     --text: #ededed;
     --text-strong: #fafafa;
@@ -351,18 +351,22 @@
   }
 }
 
-/* Warm action colors remain legible on the dark workspace. */
+/* Blue actions and cool surfaces in the existing dark theme. */
 [data-theme="dark"] {
-  --action: #e59a7c;
-  --action-hover: #f2b196;
-  --action-ink: #302018;
-  --action-soft: #493126;
+  --action: #75aaff;
+  --action-hover: #95bdff;
+  --action-ink: #101c30;
+  --action-soft: #243c60;
+  --selected: #91baff;
+  --selected-soft: rgba(117, 170, 255, 0.16);
 }
 @media (prefers-color-scheme: dark) {
   html:not([data-theme]) {
-    --action: #e59a7c;
-    --action-hover: #f2b196;
-    --action-ink: #302018;
-    --action-soft: #493126;
+    --action: #75aaff;
+    --action-hover: #95bdff;
+    --action-ink: #101c30;
+    --action-soft: #243c60;
+    --selected: #91baff;
+    --selected-soft: rgba(117, 170, 255, 0.16);
   }
 }

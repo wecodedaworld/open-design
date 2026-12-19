@@ -77,7 +77,7 @@
      translucent ink took its tone from whatever scrolled under it and read
      washed-out over the pale page. Dark mode keeps the alpha below; #5c5c5c is
      far too dark on that ground. */
-  --rail-ink-quiet: #5c5c5c;
+  --rail-ink-quiet: var(--text-muted);
   /* Fill the grid track (0 collapsed → rail width expanded) rather than a
      fixed width, so a 0-wide track truly hides the rail instead of letting a
      56px rail overflow it. The rail box itself is a transparent container; the
@@ -1871,7 +1871,7 @@ body[data-web-modal-scroll-lock] .entry-main--scroll {
      pseudo scrolls away with the content, and `::before` is already taken by
      the top scroll-fade band above. */
   margin: 0 12px 12px 0;
-  --entry-content-surface: rgba(255, 255, 255, 0.85);
+  --entry-content-surface: var(--bg);
   --entry-content-ring: var(--glass-refract-ring-edge);
   background: var(--entry-content-surface);
   -webkit-backdrop-filter: var(--material-thin-backdrop);
